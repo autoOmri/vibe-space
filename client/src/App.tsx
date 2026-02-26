@@ -8,6 +8,7 @@ import Onboarding from './pages/Onboarding';
 import IDE from './pages/IDE';
 import PublicSpace from './pages/PublicSpace';
 import VerifyAccess from './pages/VerifyAccess';
+import HelloWorld from './pages/HelloWorld';
 
 export default function App() {
   return (
@@ -35,6 +36,7 @@ export default function App() {
               <IDE />
             </ProtectedRoute>
           } />
+          <Route path="/hello" element={<HelloWorld />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </AuthProvider>
